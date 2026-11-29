@@ -1,0 +1,257 @@
+{
+  "config": {
+    "title": "Les composantes de l'environnement",
+    "description": "Teste tes connaissances sur les composantes de l'environnement et les instruments de mesure de la sortie au collège",
+    "imageUrl": "/images/quiz/environnement-composantes-6eme/sortie-college-coucher-soleil.webp",
+    "spoilerMode": false,
+    "difficulty": 2,
+    "questionCount": 20,
+    "category": "CM2",
+    "createdAt": "2026-11-29",
+    "tag": [
+      "Sciences",
+      "SVT",
+      "Environnement",
+      "6e"
+    ],
+    "level": "6eme",
+    "subject": "Sciences",
+    "summaryUrl": "/resumes/environnement-composantes-6eme.html"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "question": "Qu'est-ce que l'environnement ?",
+      "choices": [
+        "Seulement les forêts et les animaux sauvages",
+        "Uniquement les bâtiments de la ville",
+        "Le climat de toute la planète",
+        "Notre cadre de vie : l'espace qui nous entoure avec tous les éléments qui s'y trouvent"
+      ],
+      "correctAnswer": "Notre cadre de vie : l'espace qui nous entoure avec tous les éléments qui s'y trouvent",
+      "imageUrl": null
+    },
+    {
+      "id": 2,
+      "question": "Quel type de sol est plein de petits cailloux ?",
+      "choices": [
+        "Un sol terreux",
+        "Un sol totalement recouvert de végétaux",
+        "Un sol caillouteux",
+        "Un sol liquide"
+      ],
+      "correctAnswer": "Un sol caillouteux",
+      "imageUrl": null
+    },
+    {
+      "id": 3,
+      "question": "Quelle composante de l'environnement regroupe les animaux et les végétaux ?",
+      "choices": [
+        "La composante minérale",
+        "La composante biologique",
+        "La composante anthropique",
+        "La composante physique"
+      ],
+      "correctAnswer": "La composante biologique",
+      "imageUrl": null
+    },
+    {
+      "id": 4,
+      "question": "Quelles sont les 3 composantes de l'environnement ?",
+      "choices": [
+        "Biologique, minérale et anthropique",
+        "Biologique, chimique et solaire",
+        "Minérale, liquide et gazeuse",
+        "Animale, végétale et humaine"
+      ],
+      "correctAnswer": "Biologique, minérale et anthropique",
+      "imageUrl": null
+    },
+    {
+      "id": 5,
+      "question": "Que contient la composante minérale ?",
+      "choices": [
+        "Les animaux et les végétaux",
+        "Les routes et les bâtiments",
+        "Les déchets et les machines",
+        "L'eau, les roches et les gaz de l'air"
+      ],
+      "correctAnswer": "L'eau, les roches et les gaz de l'air",
+      "imageUrl": null
+    },
+    {
+      "id": 6,
+      "question": "Que sont les composantes anthropiques ?",
+      "choices": [
+        "Des éléments vivants qui se reproduisent",
+        "Des roches naturelles",
+        "Des éléments artificiels, manifestations de l'activité de l'homme",
+        "Des gaz présents dans l'air"
+      ],
+      "correctAnswer": "Des éléments artificiels, manifestations de l'activité de l'homme",
+      "imageUrl": null
+    },
+    {
+      "id": 7,
+      "question": "Une bouteille en plastique oubliée dans la cour appartient à quelle composante ?",
+      "choices": [
+        "Biologique",
+        "Anthropique",
+        "Minérale",
+        "Aucune composante"
+      ],
+      "correctAnswer": "Anthropique",
+      "imageUrl": null
+    },
+    {
+      "id": 8,
+      "question": "Une feuille morte appartient à quelle composante ?",
+      "choices": [
+        "Biologique, car c'est un reste d'organisme vivant",
+        "Minérale, car elle ne bouge plus",
+        "Anthropique, car elle tombe dans la cour",
+        "Aucune, car elle n'est plus vivante"
+      ],
+      "correctAnswer": "Biologique, car c'est un reste d'organisme vivant",
+      "imageUrl": null
+    },
+    {
+      "id": 9,
+      "question": "Un caillou ramassé dans la cour appartient à quelle composante ?",
+      "choices": [
+        "Biologique",
+        "Anthropique",
+        "Aucune composante",
+        "Minérale"
+      ],
+      "correctAnswer": "Minérale",
+      "imageUrl": null
+    },
+    {
+      "id": 10,
+      "question": "Lequel de ces éléments est un être vivant ?",
+      "choices": [
+        "Un caillou",
+        "Une bouteille en plastique",
+        "Un olivier",
+        "L'eau d'une flaque"
+      ],
+      "correctAnswer": "Un olivier",
+      "imageUrl": null
+    },
+    {
+      "id": 11,
+      "question": "Que font les êtres vivants ?",
+      "choices": [
+        "Ils bougent tous et ne se nourrissent pas",
+        "Ils se nourrissent, respirent et se reproduisent",
+        "Ils respirent seulement",
+        "Ils ne font que grandir"
+      ],
+      "correctAnswer": "Ils se nourrissent, respirent et se reproduisent",
+      "imageUrl": null
+    },
+    {
+      "id": 12,
+      "question": "Qu'est-ce qu'un milieu de vie ?",
+      "choices": [
+        "Un lieu où vivent des êtres vivants",
+        "Un lieu sans aucun être vivant",
+        "Une machine construite par l'homme",
+        "Un instrument de mesure"
+      ],
+      "correctAnswer": "Un lieu où vivent des êtres vivants",
+      "imageUrl": null
+    },
+    {
+      "id": 13,
+      "question": "Que veut dire « composant minéral » ?",
+      "choices": [
+        "Ce qui est vivant et naturel",
+        "Ce qui est fabriqué par l'homme",
+        "Ce qui bouge toujours",
+        "Ce qui n'est pas vivant et qui est naturel"
+      ],
+      "correctAnswer": "Ce qui n'est pas vivant et qui est naturel",
+      "imageUrl": null
+    },
+    {
+      "id": 14,
+      "question": "Quelles sont les 3 caractéristiques physiques de l'environnement étudiées ?",
+      "choices": [
+        "La température, le vent et la pluie",
+        "L'humidité, le bruit et l'odeur",
+        "La température, l'humidité et l'éclairement",
+        "La hauteur, le poids et la couleur"
+      ],
+      "correctAnswer": "La température, l'humidité et l'éclairement",
+      "imageUrl": null
+    },
+    {
+      "id": 15,
+      "question": "Dans quelle unité mesure-t-on la température de l'air ?",
+      "choices": [
+        "En lux",
+        "En degrés Celsius (°C)",
+        "En pourcentage (%)",
+        "En mètres"
+      ],
+      "correctAnswer": "En degrés Celsius (°C)",
+      "imageUrl": null
+    },
+    {
+      "id": 16,
+      "question": "Quel instrument mesure la température de l'air ?",
+      "acceptedAnswers": [
+        "thermomètre",
+        "le thermomètre",
+        "un thermomètre"
+      ],
+      "imageUrl": null
+    },
+    {
+      "id": 17,
+      "question": "Quel instrument mesure l'humidité de l'air ?",
+      "acceptedAnswers": [
+        "hygromètre",
+        "l'hygromètre",
+        "un hygromètre",
+        "hygrometre"
+      ],
+      "imageUrl": null
+    },
+    {
+      "id": 18,
+      "question": "Quel instrument mesure l'éclairement (la luminosité) ?",
+      "acceptedAnswers": [
+        "luxmètre",
+        "le luxmètre",
+        "un luxmètre",
+        "luxmetre"
+      ],
+      "imageUrl": null
+    },
+    {
+      "id": 19,
+      "question": "Quelle est l'unité de mesure de l'éclairement ?",
+      "acceptedAnswers": [
+        "lux",
+        "le lux",
+        "les lux"
+      ],
+      "imageUrl": null
+    },
+    {
+      "id": 20,
+      "question": "Quel instrument sert à placer le nord sur le plan ?",
+      "choices": [
+        "La boussole",
+        "Le luxmètre",
+        "L'hygromètre",
+        "Le thermomètre"
+      ],
+      "correctAnswer": "La boussole",
+      "imageUrl": null
+    }
+  ]
+}

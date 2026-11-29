@@ -15,6 +15,7 @@
     "diviser-par-2-par-4",
     "energies-renouvelables-6eme",
     "english-vocabulary-test",
+    "environnement-composantes-6eme",
     "fantome-canterville-chapitre-1",
     "fantome-canterville-chapitre-2",
     "fantome-canterville-chapitre-3",
@@ -36,6 +37,7 @@
     "orthographe-erreurs-courantes",
     "orthographe-homophones",
     "physique-chimie-materiaux-6eme",
+    "roches-paysage-mont-aiguille-6eme",
     "school-life-english",
     "spongebob",
     "systeme-solaire",
@@ -75,7 +77,7 @@
     "Physique",
     "Sciences"
   ],
-  "count": 56,
-  "lastUpdated": "2026-11-15T16:11:53.316353",
+  "count": 58,
+  "lastUpdated": "2026-11-29T13:49:57.569435",
   "generated_by": "api.py"
 }

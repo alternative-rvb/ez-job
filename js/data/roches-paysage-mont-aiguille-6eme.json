@@ -1,0 +1,256 @@
+{
+  "config": {
+    "title": "Les roches et le paysage du Mont Aiguille",
+    "description": "Entraîne-toi sur le calcaire, la marne, l'érosion et la végétation du Mont Aiguille",
+    "imageUrl": "/images/quiz/roches-paysage-mont-aiguille-6eme/mont-aiguille-lumiere-alpine.webp",
+    "spoilerMode": false,
+    "difficulty": 2,
+    "questionCount": 20,
+    "category": "CM2",
+    "createdAt": "2026-11-29",
+    "tag": [
+      "Sciences",
+      "SVT",
+      "Roches",
+      "6e"
+    ],
+    "level": "6eme",
+    "subject": "Sciences",
+    "summaryUrl": "/resumes/roches-paysage-mont-aiguille-6eme.html"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "question": "Dans quel massif se trouve le Mont Aiguille ?",
+      "choices": [
+        "Les Pyrénées",
+        "Les Vosges",
+        "Le Jura",
+        "Le Vercors"
+      ],
+      "correctAnswer": "Le Vercors",
+      "imageUrl": null
+    },
+    {
+      "id": 2,
+      "question": "Quelle est l'altitude du Mont Aiguille ?",
+      "choices": [
+        "1 087 m",
+        "2 870 m",
+        "2 087 m",
+        "3 087 m"
+      ],
+      "correctAnswer": "2 087 m",
+      "imageUrl": null
+    },
+    {
+      "id": 3,
+      "question": "Quelles parties du Mont Aiguille sont légendées sur le schéma ?",
+      "choices": [
+        "La plage, la falaise et la forêt",
+        "Le sommet, la falaise et les flancs avec des éboulis",
+        "Le sommet, la rivière et le glacier",
+        "La grotte, le sommet et la plaine"
+      ],
+      "correctAnswer": "Le sommet, la falaise et les flancs avec des éboulis",
+      "imageUrl": null
+    },
+    {
+      "id": 4,
+      "question": "Comment s'appelle la paroi presque verticale sous le sommet ?",
+      "choices": [
+        "La falaise",
+        "Le plateau",
+        "La vallée",
+        "Le flanc"
+      ],
+      "correctAnswer": "La falaise",
+      "imageUrl": null
+    },
+    {
+      "id": 5,
+      "question": "Qu'est-ce que des éboulis ?",
+      "choices": [
+        "Des plantes qui poussent sur les roches",
+        "Des cours d'eau de montagne",
+        "Des nuages accrochés au sommet",
+        "Des blocs de roche tombés qui s'accumulent au pied d'une falaise"
+      ],
+      "correctAnswer": "Des blocs de roche tombés qui s'accumulent au pied d'une falaise",
+      "imageUrl": null
+    },
+    {
+      "id": 6,
+      "question": "Quelle roche dure forme la falaise du Mont Aiguille ?",
+      "acceptedAnswers": [
+        "calcaire",
+        "le calcaire",
+        "du calcaire"
+      ],
+      "imageUrl": null
+    },
+    {
+      "id": 7,
+      "question": "Quelle roche tendre se trouve sous le calcaire ?",
+      "acceptedAnswers": [
+        "marne",
+        "la marne",
+        "de la marne"
+      ],
+      "imageUrl": null
+    },
+    {
+      "id": 8,
+      "question": "Quelle roche est la plus tendre ?",
+      "choices": [
+        "La marne",
+        "Le calcaire",
+        "Les deux sont aussi dures",
+        "Aucune des deux"
+      ],
+      "correctAnswer": "La marne",
+      "imageUrl": null
+    },
+    {
+      "id": 9,
+      "question": "Quelle roche salit l'eau de pluie qui coule dessus ?",
+      "choices": [
+        "Le calcaire",
+        "Les deux roches",
+        "Aucune des deux",
+        "La marne"
+      ],
+      "correctAnswer": "La marne",
+      "imageUrl": null
+    },
+    {
+      "id": 10,
+      "question": "Que fait l'eau de pluie qui coule sur le calcaire ?",
+      "choices": [
+        "Elle l'emporte avec elle",
+        "Elle le transforme en marne",
+        "Elle glisse dessus sans l'entraîner",
+        "Elle le fait fondre"
+      ],
+      "correctAnswer": "Elle glisse dessus sans l'entraîner",
+      "imageUrl": null
+    },
+    {
+      "id": 11,
+      "question": "Que fait l'eau de pluie qui coule sur la marne ?",
+      "choices": [
+        "Elle glisse dessus sans rien emporter",
+        "Elle entraîne de la marne avec elle",
+        "Elle la rend plus dure",
+        "Elle ne la touche pas"
+      ],
+      "correctAnswer": "Elle entraîne de la marne avec elle",
+      "imageUrl": null
+    },
+    {
+      "id": 12,
+      "question": "Que se passe-t-il quand l'eau s'infiltre dans le calcaire ?",
+      "choices": [
+        "Elle agrandit les fissures",
+        "Elle bouche les fissures",
+        "Elle rend le calcaire plus tendre d'un coup",
+        "Elle fait pousser la roche"
+      ],
+      "correctAnswer": "Elle agrandit les fissures",
+      "imageUrl": null
+    },
+    {
+      "id": 13,
+      "question": "Pourquoi des blocs de calcaire tombent-ils en bordure du sommet ?",
+      "choices": [
+        "Parce que le calcaire est plus tendre que la marne",
+        "Parce que le vent pousse les blocs",
+        "Parce que les animaux les font tomber",
+        "Parce que la marne tendre située en dessous est altérée par l'eau"
+      ],
+      "correctAnswer": "Parce que la marne tendre située en dessous est altérée par l'eau",
+      "imageUrl": null
+    },
+    {
+      "id": 14,
+      "question": "Comment s'appelle le phénomène d'usure et de transport des roches par l'eau ?",
+      "acceptedAnswers": [
+        "érosion",
+        "l'érosion",
+        "erosion"
+      ],
+      "imageUrl": null
+    },
+    {
+      "id": 15,
+      "question": "Que veut dire « érosion » ?",
+      "choices": [
+        "La formation de nouvelles roches",
+        "L'usure des roches et le transport de leurs débris par l'eau, le vent ou la glace",
+        "La croissance des plantes sur les roches",
+        "Le refroidissement de la roche"
+      ],
+      "correctAnswer": "L'usure des roches et le transport de leurs débris par l'eau, le vent ou la glace",
+      "imageUrl": null
+    },
+    {
+      "id": 16,
+      "question": "Quel milieu trouve-t-on sur le plateau du sommet ?",
+      "choices": [
+        "Une pelouse sèche, très ensoleillée, avec peu d'eau",
+        "Une forêt de hêtres très humide",
+        "Un lac de montagne",
+        "Un marécage"
+      ],
+      "correctAnswer": "Une pelouse sèche, très ensoleillée, avec peu d'eau",
+      "imageUrl": null
+    },
+    {
+      "id": 17,
+      "question": "Quel arbre pousse sur le calcaire en altitude, dans les fissures de la roche ?",
+      "acceptedAnswers": [
+        "pin à crochets",
+        "le pin à crochets",
+        "pins à crochets",
+        "pin a crochets"
+      ],
+      "imageUrl": null
+    },
+    {
+      "id": 18,
+      "question": "Le Mont Aiguille a perdu une dizaine de mètres de hauteur. Pourquoi ?",
+      "choices": [
+        "À cause de la construction d'une route",
+        "Parce que la montagne a fondu",
+        "À cause d'éboulements liés à l'érosion",
+        "Parce que les plantes l'ont rongé"
+      ],
+      "correctAnswer": "À cause d'éboulements liés à l'érosion",
+      "imageUrl": null
+    },
+    {
+      "id": 19,
+      "question": "Que faut-il toujours écrire en plus du dessin pour un schéma de paysage ?",
+      "choices": [
+        "Seulement des couleurs",
+        "Un titre et des légendes",
+        "Uniquement le nom du dessinateur",
+        "Rien d'autre"
+      ],
+      "correctAnswer": "Un titre et des légendes",
+      "imageUrl": null
+    },
+    {
+      "id": 20,
+      "question": "Quel élément du paysage du Mont Aiguille est le plus élevé ?",
+      "choices": [
+        "Le sommet",
+        "Les éboulis",
+        "Le pied de la falaise",
+        "Les flancs"
+      ],
+      "correctAnswer": "Le sommet",
+      "imageUrl": null
+    }
+  ]
+}
