@@ -290,7 +290,7 @@ export class QuizSelector {
 
     // ANCHOR: jaquettes affichées pixellisées en permanence
     pixelateCovers() {
-        document.querySelectorAll('.quiz-card .quiz-cover').forEach(cover => pixelateImage(cover, 36));
+        document.querySelectorAll('.quiz-card .quiz-cover').forEach(cover => pixelateImage(cover, 60));
     }
 
     /**
